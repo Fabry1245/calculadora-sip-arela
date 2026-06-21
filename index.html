@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora SIP - Arela</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <h1>
+        <span class="logo">A</span>RELA
+    </h1>
+    <p>Calculadora de % SIP</p>
+</header>
+
+<div class="contenedor">
+
+    <h2>
+        <i class="fa-solid fa-calculator"></i>
+        Calculadora SIP
+    </h2>
+
+    <label>
+        <i class="fa-solid fa-chart-column"></i>
+        Venta Neta
+    </label>
+    <input type="number"
+           id="venta"
+           placeholder="Ingrese la venta neta"
+           autofocus>
+
+    <label>
+        <i class="fa-solid fa-credit-card"></i>
+        Crédito SIP
+    </label>
+    <input type="number"
+           id="credito"
+           placeholder="Ingrese crédito SIP">
+
+    <label>
+        <i class="fa-solid fa-qrcode"></i>
+        QR SIP
+    </label>
+    <input type="number"
+           id="qr"
+           placeholder="Ingrese QR SIP">
+
+    <label>
+        <i class="fa-solid fa-money-check-dollar"></i>
+        Débito SIP
+    </label>
+    <input type="number"
+           id="debito"
+           placeholder="Ingrese débito SIP">
+
+    <div class="botones">
+
+        <button class="btn-calcular" onclick="calcular()">
+            <i class="fa-solid fa-percent"></i>
+            Calcular
+        </button>
+
+        <button class="btn-limpiar" onclick="limpiar()">
+            <i class="fa-solid fa-trash"></i>
+            Limpiar
+        </button>
+
+    </div>
+
+    <div class="resultado">
+
+        <h3>PORCENTAJE SIP</h3>
+
+        <div class="porcentaje" id="porcentaje">
+            0.00%
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

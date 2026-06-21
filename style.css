@@ -1,0 +1,153 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    min-height:100vh;
+}
+
+header{
+    background:#e30613;
+    color:white;
+    text-align:center;
+    padding:25px;
+    box-shadow:0 3px 10px rgba(0,0,0,.2);
+}
+
+.logo{
+    color:#ffcc00;
+    font-size:50px;
+    font-weight:bold;
+}
+
+header h1{
+    font-size:40px;
+}
+
+header p{
+    margin-top:5px;
+    font-size:18px;
+}
+
+.contenedor{
+    background:white;
+    width:90%;
+    max-width:500px;
+    margin:30px auto;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+}
+
+.contenedor h2{
+    text-align:center;
+    color:#e30613;
+    margin-bottom:25px;
+}
+
+label{
+    display:block;
+    margin-top:18px;
+    margin-bottom:8px;
+    font-weight:600;
+    color:#444;
+}
+
+input{
+    width:100%;
+    padding:15px;
+    border:2px solid #ddd;
+    border-radius:12px;
+    font-size:16px;
+    transition:.3s;
+}
+
+input:focus{
+    outline:none;
+    border-color:#ffcc00;
+    box-shadow:0 0 8px rgba(255,204,0,.6);
+}
+
+.botones{
+    margin-top:30px;
+    display:flex;
+    gap:15px;
+}
+
+button{
+    flex:1;
+    padding:16px;
+    border:none;
+    border-radius:12px;
+    font-size:16px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn-calcular{
+    background:#e30613;
+    color:white;
+}
+
+.btn-calcular:hover{
+    background:#b0000b;
+}
+
+.btn-limpiar{
+    background:#ffcc00;
+    color:#222;
+}
+
+.btn-limpiar:hover{
+    background:#e0b400;
+}
+
+.resultado{
+    margin-top:35px;
+    text-align:center;
+    background:#fafafa;
+    padding:25px;
+    border-radius:20px;
+    border:2px solid #eee;
+}
+
+.resultado h3{
+    color:#666;
+    margin-bottom:15px;
+}
+
+.porcentaje{
+    font-size:60px;
+    font-weight:bold;
+    color:#e30613;
+}
+
+@media(max-width:600px){
+
+    header h1{
+        font-size:32px;
+    }
+
+    .logo{
+        font-size:42px;
+    }
+
+    .contenedor{
+        width:95%;
+        padding:20px;
+    }
+
+    .botones{
+        flex-direction:column;
+    }
+
+    .porcentaje{
+        font-size:48px;
+    }
+
+}
